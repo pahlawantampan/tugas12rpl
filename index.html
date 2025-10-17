@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas Database MySQL Kelas XII RPL Semester Ganjil</title>
+    <style>
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: #f5f7fa;
+        color: #222;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+      }
+      header {
+        background-color: #0d6efd;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+      }
+      main {
+        padding: 30px;
+        max-width: 900px;
+        margin: auto;
+        background-color: #fff;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        font-size: 24px;
+        text-align: center;
+      }
+      ol {
+        counter-reset: soal;
+      }
+      li {
+        margin-bottom: 15px;
+        list-style: none;
+      }
+      li::before {
+        counter-increment: soal;
+        content: counter(soal) ". ";
+        font-weight: bold;
+      }
+      .options {
+        margin-left: 25px;
+      }
+      .options label {
+        display: block;
+        margin-bottom: 4px;
+      }
+      .section-title {
+        background-color: #e9ecef;
+        padding: 8px 12px;
+        margin-top: 30px;
+        font-weight: bold;
+        border-left: 5px solid #0d6efd;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Tugas Hari Sabtu <br />Soal Pilihan Ganda Database MySQL<br />Kelas XII RPL, Jam Ke : 1-4<br />Tulis Pertanyaan dan Jawaban Yang Anda Pilih</h1>
+    </header>
+
+    <main>
+      <div class="section-title">A. Dasar MySQL</div>
+      <ol>
+        <li>
+          MySQL termasuk jenis database…
+          <div class="options">
+            <label>a. Hierarki</label>
+            <label>b. Relasional</label>
+            <label>c. Non-relasional</label>
+            <label>d. Flat-file</label>
+          </div>
+        </li>
+        <li>
+          Perintah untuk menampilkan semua database di MySQL adalah…
+          <div class="options">
+            <label>a. SHOW ALL DATABASE</label>
+            <label>b. SHOW DATABASES;</label>
+            <label>c. LIST DATABASE;</label>
+            <label>d. SELECT DATABASE;</label>
+          </div>
+        </li>
+        <li>
+          Untuk memilih database yang akan digunakan, perintahnya adalah…
+          <div class="options">
+            <label>a. USE nama_database;</label>
+            <label>b. SELECT nama_database;</label>
+            <label>c. CHOOSE nama_database;</label>
+            <label>d. PICK nama_database;</label>
+          </div>
+        </li>
+        <li>
+          MySQL berjalan di sisi…
+          <div class="options">
+            <label>a. Client</label>
+            <label>b. Server</label>
+            <label>c. Browser</label>
+            <label>d. Cloud</label>
+          </div>
+        </li>
+        <li>
+          Ekstensi file default hasil ekspor MySQL adalah…
+          <div class="options">
+            <label>a. .txt</label>
+            <label>b. .sql</label>
+            <label>c. .db</label>
+            <label>d. .csv</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-title">B. Struktur Tabel</div>
+      <ol start="6">
+        <li>
+          Perintah untuk membuat tabel baru adalah…
+          <div class="options">
+            <label>a. CREATE DATABASE</label>
+            <label>b. CREATE TABLE</label>
+            <label>c. INSERT TABLE</label>
+            <label>d. ADD TABLE</label>
+          </div>
+        </li>
+        <li>
+          Primary key digunakan untuk…
+          <div class="options">
+            <label>a. Menandai kolom yang unik dan tidak boleh kosong</label>
+            <label>b. Menyimpan data teks</label>
+            <label>c. Menandai kolom yang berisi tanggal</label>
+            <label>d. Menghapus tabel</label>
+          </div>
+        </li>
+        <li>
+          Untuk menghapus tabel digunakan perintah…
+          <div class="options">
+            <label>a. DELETE TABLE</label>
+            <label>b. REMOVE TABLE</label>
+            <label>c. DROP TABLE</label>
+            <label>d. ERASE TABLE</label>
+          </div>
+        </li>
+        <li>
+          Untuk menambahkan kolom baru pada tabel digunakan…
+          <div class="options">
+            <label>a. UPDATE TABLE</label>
+            <label>b. ALTER TABLE</label>
+            <label>c. CHANGE TABLE</label>
+            <label>d. MODIFY TABLE</label>
+          </div>
+        </li>
+        <li>
+          Perintah <code>DESCRIBE nama_tabel;</code> digunakan untuk…
+          <div class="options">
+            <label>a. Menampilkan isi tabel</label>
+            <label>b. Menampilkan struktur tabel</label>
+            <label>c. Menambah kolom baru</label>
+            <label>d. Menghapus tabel</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-title">C. Manipulasi Data (DML)</div>
+      <ol start="11">
+        <li>
+          Untuk menambahkan data ke dalam tabel digunakan perintah…
+          <div class="options">
+            <label>a. ADD</label>
+            <label>b. INSERT INTO</label>
+            <label>c. PUT</label>
+            <label>d. UPDATE</label>
+          </div>
+        </li>
+        <li>
+          Perintah untuk menampilkan data dari tabel adalah…
+          <div class="options">
+            <label>a. DISPLAY</label>
+            <label>b. SELECT</label>
+            <label>c. SHOW</label>
+            <label>d. PRINT</label>
+          </div>
+        </li>
+        <li>
+          Untuk menghapus data dalam tabel digunakan perintah…
+          <div class="options">
+            <label>a. DROP</label>
+            <label>b. DELETE</label>
+            <label>c. REMOVE</label>
+            <label>d. TRUNCATE</label>
+          </div>
+        </li>
+        <li>
+          Perintah untuk memperbarui data dalam tabel adalah…
+          <div class="options">
+            <label>a. EDIT</label>
+            <label>b. REPLACE</label>
+            <label>c. UPDATE</label>
+            <label>d. MODIFY</label>
+          </div>
+        </li>
+        <li>
+          Untuk menghapus seluruh isi tabel tanpa menghapus strukturnya digunakan…
+          <div class="options">
+            <label>a. DROP</label>
+            <label>b. TRUNCATE</label>
+            <label>c. DELETE ALL</label>
+            <label>d. REMOVE</label>
+          </div>
+        </li>
+      </ol>
+
+      <!-- Anda dapat menambahkan bagian D hingga J seperti pola di atas -->
+      <div class="section-title">D. Query Lanjutan</div>
+      <ol start="21">
+        <li>
+          Klausa WHERE digunakan untuk…
+          <div class="options">
+            <label>a. Mengurutkan data</label>
+            <label>b. Menentukan kondisi dalam query</label>
+            <label>c. Mengelompokkan data</label>
+            <label>d. Menghapus data</label>
+          </div>
+        </li>
+        <li>
+          Untuk mengurutkan data dari hasil query digunakan…
+          <div class="options">
+            <label>a. GROUP BY</label>
+            <label>b. ORDER BY</label>
+            <label>c. SORT BY</label>
+            <label>d. ARRANGE BY</label>
+          </div>
+        </li>
+        <li>
+          Keyword ASC berarti…
+          <div class="options">
+            <label>a. Menampilkan data secara acak</label>
+            <label>b. Menampilkan data secara menurun</label>
+            <label>c. Menampilkan data secara menaik</label>
+            <label>d. Menghapus data</label>
+          </div>
+        </li>
+        <li>
+          Untuk menampilkan jumlah baris data digunakan fungsi…
+          <div class="options">
+            <label>a. COUNT()</label>
+            <label>b. SUM()</label>
+            <label>c. MAX()</label>
+            <label>d. AVG()</label>
+          </div>
+        </li>
+        <li>
+          Perintah <code>SELECT * FROM siswa LIMIT 5;</code> artinya…
+          <div class="options">
+            <label>a. Menampilkan 5 kolom pertama</label>
+            <label>b. Menampilkan 5 baris pertama</label>
+            <label>c. Menampilkan 5 tabel pertama</label>
+            <label>d. Menghapus 5 baris pertama</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-title">E. Fungsi dan Operator</div>
+      <ol start="26">
+        <li>
+          Fungsi untuk menghitung total nilai kolom numerik adalah…
+          <div class="options">
+            <label>a. COUNT()</label>
+            <label>b. SUM()</label>
+            <label>c. AVG()</label>
+            <label>d. MAX()</label>
+          </div>
+        </li>
+        <li>
+          Untuk mencari nilai rata-rata digunakan fungsi…
+          <div class="options">
+            <label>a. TOTAL()</label>
+            <label>b. AVG()</label>
+            <label>c. SUM()</label>
+            <label>d. MEAN()</label>
+          </div>
+        </li>
+        <li>
+          Operator LIKE digunakan untuk…
+          <div class="options">
+            <label>a. Mencari nilai eksak</label>
+            <label>b. Mencari pola teks</label>
+            <label>c. Mengurutkan data</label>
+            <label>d. Menghapus data</label>
+          </div>
+        </li>
+        <li>
+          Simbol persen (%) dalam LIKE berarti…
+          <div class="options">
+            <label>a. Hanya satu karakter</label>
+            <label>b. Banyak karakter (wildcard)</label>
+            <label>c. Angka 100</label>
+            <label>d. Tidak berarti apa-apa</label>
+          </div>
+        </li>
+        <li>
+          Fungsi <code>UPPER()</code> digunakan untuk…
+          <div class="options">
+            <label>a. Mengubah huruf menjadi kecil</label>
+            <label>b. Mengubah huruf menjadi besar</label>
+            <label>c. Menghapus spasi</label>
+            <label>d. Menggabungkan teks</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-title">F. Relasi Tabel</div>
+      <ol start="31">
+        <li>
+          Relasi antara dua tabel biasanya ditentukan oleh…
+          <div class="options">
+            <label>a. Primary key dan Foreign key</label>
+            <label>b. Nama tabel</label>
+            <label>c. Jumlah kolom</label>
+            <label>d. Tipe data</label>
+          </div>
+        </li>
+        <li>
+          Foreign key berfungsi untuk…
+          <div class="options">
+            <label>a. Menghapus tabel lain</label>
+            <label>b. Menghubungkan tabel dengan tabel lain</label>
+            <label>c. Mengurutkan data</label>
+            <label>d. Menambahkan kolom baru</label>
+          </div>
+        </li>
+        <li>
+          Relasi satu ke banyak disebut…
+          <div class="options">
+            <label>a. One to Many</label>
+            <label>b. One to One</label>
+            <label>c. Many to Many</label>
+            <label>d. Many to One</label>
+          </div>
+        </li>
+        <li>
+          JOIN digunakan untuk…
+          <div class="options">
+            <label>a. Menggabungkan dua tabel atau lebih</label>
+            <label>b. Menghapus tabel</label>
+            <label>c. Menambah kolom</label>
+            <label>d. Menyusun indeks</label>
+          </div>
+        </li>
+        <li>
+          INNER JOIN akan menampilkan data…
+          <div class="options">
+            <label>a. Dari tabel pertama saja</label>
+            <label>b. Dari tabel kedua saja</label>
+            <label>c. Yang memiliki pasangan data di kedua tabel</label>
+            <label>d. Semua data dari kedua tabel</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-title">G. Keamanan dan User</div>
+      <ol start="36">
+        <li>
+          Perintah untuk membuat user baru di MySQL adalah…
+          <div class="options">
+            <label>a. CREATE USER</label>
+            <label>b. ADD USER</label>
+            <label>c. INSERT USER</label>
+            <label>d. NEW USER</label>
+          </div>
+        </li>
+        <li>
+          Untuk memberi hak akses kepada user digunakan perintah…
+          <div class="options">
+            <label>a. ACCESS</label>
+            <label>b. GRANT</label>
+            <label>c. ALLOW</label>
+            <label>d. PERMIT</label>
+          </div>
+        </li>
+        <li>
+          Perintah <code>REVOKE</code> digunakan untuk…
+          <div class="options">
+            <label>a. Menghapus hak akses user</label>
+            <label>b. Menambah hak akses user</label>
+            <label>c. Membuat database baru</label>
+            <label>d. Mengubah password user</label>
+          </div>
+        </li>
+        <li>
+          Untuk mengganti password user digunakan perintah…
+          <div class="options">
+            <label>a. UPDATE USER</label>
+            <label>b. ALTER USER</label>
+            <label>c. CHANGE PASSWORD</label>
+            <label>d. MODIFY USER</label>
+          </div>
+        </li>
+        <li>
+          Perintah untuk melihat daftar user di MySQL terdapat pada tabel…
+          <div class="options">
+            <label>a. user_list</label>
+            <label>b. mysql.user</label>
+            <label>c. admin.user</label>
+            <label>d. account_list</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-title">H. Backup dan Restore</div>
+      <ol start="41">
+        <li>
+          Perintah untuk melakukan backup database dari command line adalah…
+          <div class="options">
+            <label>a. mysqldump</label>
+            <label>b. mysqlcopy</label>
+            <label>c. mysqlsave</label>
+            <label>d. mysqlbackup</label>
+          </div>
+        </li>
+        <li>
+          Untuk melakukan restore hasil backup digunakan…
+          <div class="options">
+            <label>a. mysqlimport</label>
+            <label>b. mysqlrun</label>
+            <label>c. mysqlsource</label>
+            <label>d. mysqlrestore</label>
+          </div>
+        </li>
+        <li>
+          File hasil backup biasanya berekstensi…
+          <div class="options">
+            <label>a. .sql</label>
+            <label>b. .txt</label>
+            <label>c. .zip</label>
+            <label>d. .db</label>
+          </div>
+        </li>
+        <li>
+          Untuk melakukan backup seluruh database digunakan opsi…
+          <div class="options">
+            <label>a. --all-databases</label>
+            <label>b. --every-db</label>
+            <label>c. --export-all</label>
+            <label>d. --dump-all</label>
+          </div>
+        </li>
+        <li>
+          Backup otomatis pada MySQL biasanya dijadwalkan menggunakan…
+          <div class="options">
+            <label>a. Cron job</label>
+            <label>b. PhpMyAdmin</label>
+            <label>c. Query manual</label>
+            <label>d. File SQL</label>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-title">I. Optimasi dan Index</div>
+      <ol start="46">
+        <li>
+          Index pada tabel digunakan untuk…
+          <div class="options">
+            <label>a. Mempercepat pencarian data</label>
+            <label>b. Menambah kolom</label>
+            <label>c. Menghapus data</label>
+            <label>d. Menyimpan backup</label>
+          </div>
+        </li>
+        <li>
+          Untuk membuat index digunakan perintah…
+          <div class="options">
+            <label>a. ADD INDEX</label>
+            <label>b. CREATE INDEX</label>
+            <label>c. NEW INDEX</label>
+            <label>d. INDEX TABLE</label>
+          </div>
+        </li>
+        <li>
+          Perintah untuk melihat index pada tabel adalah…
+          <div class="options">
+            <label>a. SHOW INDEX FROM nama_tabel;</label>
+            <label>b. LIST INDEX;</label>
+            <label>c. DISPLAY INDEX;</label>
+            <label>d. DESCRIBE INDEX;</label>
+          </div>
+        </li>
+        <li>
+          Index yang berisi nilai unik disebut…
+          <div class="options">
+            <label>a. Full Index</label>
+            <label>b. Unique Index</label>
+            <label>c. Primary Index</label>
+            <label>d. Foreign Index</label>
+          </div>
+        </li>
+        <li>
+          Keuntungan utama penggunaan index adalah…
+          <div class="options">
+            <label>a. Menambah ukuran file database</label>
+            <label>b. Mempercepat eksekusi query</label>
+            <label>c. Mengurangi integritas data</label>
+            <label>d. Membatasi hak akses</label>
+          </div>
+        </li>
+      </ol>
+    </main>
+  </body>
+</html>
